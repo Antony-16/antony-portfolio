@@ -1,0 +1,6 @@
+.shot{position:relative;overflow:hidden;border-radius:1.4rem 1.4rem 0 0;perspective:900px;-webkit-tap-highlight-color:transparent;outline:none}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:left top;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(1);transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.shot::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .5s;background:radial-gradient(220px circle at var(--px,50%) var(--py,50%),#c7d2fe40,transparent 70%),linear-gradient(#0c0c0c10,#0c0c0c73)}
+.shot:hover img,.shot:active img,.shot:focus img{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(1.08)}
+.shot:hover::after,.shot:active::after,.shot:focus::after{opacity:1}
+@media(prefers-reduced-motion:reduce){.shot img{transform:none!important;transition:none}}
